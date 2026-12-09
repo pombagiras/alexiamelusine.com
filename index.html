@@ -141,6 +141,65 @@
         0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 8px #9d4edd; }
         50% { opacity: 0.45; transform: scale(1.35); box-shadow: 0 0 14px #c77dff; }
       }
+      .hero-meta-actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      @media (max-width: 480px) {
+        .hero-meta-actions {
+          flex-wrap: nowrap;
+          gap: 6px;
+          justify-content: center;
+        }
+        .hero-meta-actions .textos-status-container,
+        .hero-meta-actions .status-container,
+        .hero-meta-actions .btn-oficial {
+          padding: 5px 10px !important;
+          font-size: 0.68rem !important;
+          letter-spacing: 0.5px !important;
+          white-space: nowrap !important;
+        }
+        .hero-meta-actions .textos-status-container,
+        .hero-meta-actions .status-container {
+          gap: 5px !important;
+        }
+        .hero-meta-actions .textos-status-dot,
+        .hero-meta-actions .status-dot {
+          width: 6px !important;
+          height: 6px !important;
+          flex-shrink: 0 !important;
+        }
+      }
+      @media (max-width: 379px) {
+        .hero {
+          padding-left: 12px;
+          padding-right: 12px;
+        }
+        .hero-meta-actions {
+          gap: 4px;
+        }
+        .hero-meta-actions .textos-status-container,
+        .hero-meta-actions .status-container,
+        .hero-meta-actions .btn-oficial {
+          padding: 5px 8px !important;
+        }
+      }
+      @media (max-width: 349px) {
+        .hero-meta-actions {
+          flex-wrap: wrap;
+          gap: 8px;
+          max-width: 215px;
+          margin: 0 auto;
+        }
+        .hero-meta-actions .textos-status-container,
+        .hero-meta-actions .status-container,
+        .hero-meta-actions .btn-oficial {
+          padding: 5px 10px !important;
+        }
+      }
     </style>
 
     <!-- Schema.org JSON-LD — Unified Knowledge Graph (Ecosystem-Aware) -->
@@ -431,7 +490,7 @@
                         <span>Desenvolvedora Web</span>
                         <span>Ativista Trans Não Binária</span>
                     </div>
-                    <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px;">
+                    <div class="hero-meta-actions">
                         <a href="https://alexiamelusine.com/anatomia-do-abismo-textos-originais/" class="textos-status-container" style="text-decoration: none;">
                             <span class="textos-status-dot"></span>
                             <span class="textos-status-text">Textos</span>
