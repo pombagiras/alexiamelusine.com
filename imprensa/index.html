@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030303">
+    <meta name="color-scheme" content="only dark">
+
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/png" sizes="16x16" href="https://cdn.pombagiras.com/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://cdn.pombagiras.com/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="https://cdn.pombagiras.com/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://cdn.pombagiras.com/assets/apple-touch-icon.png">
+    <link rel="manifest" href="https://alexiamelusine.com/manifest.webmanifest">
+
+    <!-- Primary Meta Tags -->
+    <title>Imprensa — Alexia Melusine</title>
+    <meta name="title" content="Imprensa — Alexia Melusine">
+    <meta name="description" content="Pombagiras não são demônios — e nunca foram. Página de imprensa de Alexia Melusine: biografia, números com fonte e data, temas para entrevistas e foto oficial.">
+    <meta name="author" content="Alexia Melusine">
+    <meta name="language" content="pt-BR">
+    <link rel="canonical" href="https://alexiamelusine.com/imprensa/">
+    <link rel="alternate" href="https://alexiamelusine.com/imprensa/" hreflang="pt-BR">
+    <link rel="alternate" href="https://alexiamelusine.com/imprensa/" hreflang="x-default">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://alexiamelusine.com/sitemap.xml">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="last-modified" content="2026-12-09">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alexiamelusine.com/imprensa/">
+    <meta property="og:site_name" content="Alexia Melusine">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Imprensa — Alexia Melusine">
+    <meta property="og:description" content="Pombagiras não são demônios — e nunca foram. Página de imprensa de Alexia Melusine: biografia, números com fonte e data, temas para entrevistas e foto oficial.">
+    <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Alexia_Melusine_Portrait_2026.png">
+    <meta property="og:image:width" content="1394">
+    <meta property="og:image:height" content="1128">
+    <meta property="og:image:alt" content="Retrato oficial de Alexia Melusine">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://alexiamelusine.com/imprensa/">
+    <meta property="twitter:title" content="Imprensa — Alexia Melusine">
+    <meta property="twitter:description" content="Pombagiras não são demônios — e nunca foram. Página de imprensa de Alexia Melusine: biografia, números com fonte e data, temas para entrevistas e foto oficial.">
+    <meta property="twitter:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Alexia_Melusine_Portrait_2026.png">
+    <meta name="twitter:creator" content="@AlexiaMelusine">
+
+    <!-- Fonts (non-blocking preload) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&display=swap"></noscript>
+
+    <!-- Root Stylesheet -->
+    <link rel="stylesheet" href="../style.css?v=3.8">
+
+    <!-- Page-scoped layout styles for /imprensa/ -->
+    <style>
+        .imprensa-nav {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px 16px;
+            padding: 12px 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        .imprensa-nav-home,
+        .imprensa-nav-links a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 28px;
+            padding: 4px 8px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .imprensa-nav-home {
+            color: #e2b84a;
+            font-weight: 600;
+        }
+
+        .imprensa-nav-home:hover,
+        .imprensa-nav-links a:hover {
+            color: var(--accent-hover);
+        }
+
+        .imprensa-nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 12px;
+        }
+
+        .imprensa-hero {
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .imprensa-eyebrow {
+            display: inline-block;
+            align-self: flex-start;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #e2b84a;
+            background: rgba(197, 155, 39, 0.12);
+            border: 1px solid rgba(197, 155, 39, 0.35);
+            padding: 4px 12px;
+            border-radius: 50px;
+        }
+
+        .imprensa-hero h1 {
+            font-family: var(--font-title);
+            font-size: clamp(1.9rem, 5vw, 2.9rem);
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--text-primary);
+            background: linear-gradient(135deg, #ffffff 30%, #e2b84a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .imprensa-subtitle-strong {
+            font-family: var(--font-title);
+            font-size: clamp(1.1rem, 2.8vw, 1.35rem);
+            font-weight: 600;
+            color: var(--accent-hover);
+            line-height: 1.4;
+        }
+
+        .imprensa-subtitle-desc,
+        .imprensa-intro {
+            font-size: 1rem;
+            line-height: 1.75;
+            color: var(--text-secondary);
+        }
+
+        .imprensa-contact-bar {
+            margin-top: 4px;
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            background: rgba(178, 34, 34, 0.08);
+            border: 1px solid rgba(178, 34, 34, 0.3);
+            font-size: 0.92rem;
+            line-height: 1.7;
+            color: var(--text-primary);
+            overflow-wrap: anywhere;
+        }
+
+        .imprensa-contact-bar a,
+        .imprensa-section a {
+            color: #f3c65f;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            padding-block: 3px;
+            display: inline-block;
+            overflow-wrap: anywhere;
+        }
+
+        .imprensa-contact-bar a:hover,
+        .imprensa-section a:hover {
+            color: var(--accent-hover);
+        }
+
+        .imprensa-section {
+            text-align: left;
+        }
+
+        .imprensa-section h2 {
+            margin-bottom: 20px;
+        }
+
+        .imprensa-section h3 {
+            font-family: var(--font-title);
+            font-size: 1.18rem;
+            font-weight: 600;
+            color: #e2b84a;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            line-height: 1.35;
+            overflow-wrap: anywhere;
+        }
+
+        .imprensa-section .manifesto-content {
+            text-align: left;
+            max-width: 100%;
+            gap: 16px;
+        }
+
+        .imprensa-section ul {
+            margin: 4px 0 8px 0;
+            padding-left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            color: var(--text-secondary);
+        }
+
+        .imprensa-section li {
+            font-size: 0.97rem;
+            line-height: 1.65;
+            overflow-wrap: anywhere;
+        }
+
+        .imprensa-quote {
+            margin: 8px 0;
+            padding: 14px 18px;
+            border-left: 3px solid #c59b27;
+            background: rgba(197, 155, 39, 0.06);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            font-family: var(--font-title);
+            font-size: 1.08rem;
+            color: var(--text-primary);
+        }
+
+        .imprensa-callout {
+            padding: 14px 18px;
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .imprensa-figure {
+            margin: 12px 0 16px 0;
+            max-width: 520px;
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .imprensa-figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .imprensa-figcaption {
+            padding: 14px 16px;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .imprensa-credit-line {
+            display: block;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .imprensa-credit-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            font-size: 0.85rem;
+        }
+
+        .imprensa-footer-contact {
+            margin-bottom: 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .imprensa-footer-mailto {
+            color: #f3c65f;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            padding: 6px 12px;
+            min-height: 28px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .imprensa-nav {
+                padding: 10px 14px;
+            }
+
+            .imprensa-section li {
+                font-size: 0.92rem;
+            }
+
+            .imprensa-hero h1 {
+                font-size: clamp(1.65rem, 7vw, 2.2rem);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imprensa-section li {
+                font-size: 0.88rem;
+                line-height: 1.6;
+            }
+        }
+    </style>
+
+    <!-- NOTE: The names/aliases Alexia Melusine, Alexia Rosa de Fogo, and Alexia Luz de Ferro represent the same single entity (Person), not different individuals. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://pombagiras.com/#author",
+          "name": "Alexia Melusine",
+          "alternateName": [
+            "Alexia Melusine",
+            "Alexia Rosa de Fogo",
+            "Alexia Luz de Ferro"
+          ],
+          "additionalName": [
+            "Alexia Rosa de Fogo",
+            "Alexia Luz de Ferro"
+          ],
+          "description": "Web developer e diretora de vídeo por IA, autora do Pombagiras.com, enciclopédia digital independente e gratuita sobre Pombagiras, Umbanda e Quimbanda.",
+          "url": "https://alexiamelusine.com",
+          "email": "mailto:contato@pombagiras.com",
+          "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexia_Melusine_Portrait_2026.png",
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q139714039",
+            "https://pombagiras.com/",
+            "https://alexiamelusine.com/",
+            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+            "https://podcasts.apple.com/us/podcast/pombagira-for%C3%A7a-revelada/id6793209367",
+            "https://www.youtube.com/@almasdepombagira",
+            "https://www.instagram.com/almasdepombagira/",
+            "https://github.com/pombagiras"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://alexiamelusine.com/#organization",
+          "name": "Alexia Melusine",
+          "url": "https://alexiamelusine.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://alexiamelusine.com/assets/favicon-512x512.png"
+          },
+          "email": "contato@pombagiras.com"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://alexiamelusine.com/#website",
+          "url": "https://alexiamelusine.com/",
+          "name": "Alexia Melusine",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://alexiamelusine.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://alexiamelusine.com/imprensa/#webpage",
+          "url": "https://alexiamelusine.com/imprensa/",
+          "name": "Imprensa — Alexia Melusine",
+          "description": "Pombagiras não são demônios — e nunca foram. Página de imprensa de Alexia Melusine: biografia, números com fonte e data, temas para entrevistas e foto oficial.",
+          "isPartOf": {
+            "@id": "https://alexiamelusine.com/#website"
+          },
+          "about": {
+            "@id": "https://pombagiras.com/#author"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexia_Melusine_Portrait_2026.png",
+            "width": 1394,
+            "height": 1128,
+            "creditText": "Alexia Melusine, CC BY 4.0, via Wikimedia Commons",
+            "license": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "inLanguage": "pt-BR",
+          "datePublished": "2026-12-09",
+          "dateModified": "2026-12-09"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://alexiamelusine.com/imprensa/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://alexiamelusine.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Imprensa",
+              "item": "https://alexiamelusine.com/imprensa/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Background Glow Canvas -->
+    <div id="glow-container">
+        <div id="cursor-glow"></div>
+    </div>
+
+    <main class="container">
+        <!-- Navigation Strip -->
+        <nav class="imprensa-nav" aria-label="Navegação da página de imprensa">
+            <a href="../" class="imprensa-nav-home">&larr; Voltar ao Início</a>
+            <div class="imprensa-nav-links">
+                <a href="#bio">Bio</a>
+                <a href="#numeros">Números</a>
+                <a href="#temas">Temas</a>
+                <a href="#contactos">Contactos &amp; Foto</a>
+            </div>
+        </nav>
+
+        <!-- Hero / Header -->
+        <header class="card imprensa-hero scroll-animate active">
+            <span class="imprensa-eyebrow">Sala de Imprensa</span>
+            <h1>Imprensa — Alexia Melusine</h1>
+            <p class="imprensa-subtitle-strong">Pombagiras não são demônios — e nunca foram.</p>
+            <p class="imprensa-subtitle-desc">Uma enciclopédia digital gratuita, feita por uma só pessoa, para preservar memória, cultura e fé sem comercializar a fé.</p>
+            <p class="imprensa-intro">
+                Alexia Melusine é web developer e diretora de vídeo por IA, autora do Pombagiras.com, enciclopédia digital independente e gratuita sobre Pombagiras, Umbanda e Quimbanda. Pessoa trans não binária, devota das Pombagiras desde a infância, cria pesquisa, filmes curtos e o podcast "Pombagira — Força Revelada" para desmistificar e preservar essa cultura — sem comercializar a fé.
+            </p>
+            <div class="imprensa-contact-bar">
+                <strong>Contacto de imprensa:</strong>
+                <a href="mailto:contato@pombagiras.com">contato@pombagiras.com</a>
+                <span aria-hidden="true"> | </span>
+                <a href="https://pombagiras.com/" target="_blank" rel="noopener noreferrer">pombagiras.com</a>
+                <span aria-hidden="true"> | </span>
+                <a href="https://alexiamelusine.com/">alexiamelusine.com</a>
+            </div>
+        </header>
+
+        <!-- Section 1: Bio -->
+        <section class="card manifesto imprensa-section scroll-animate active" id="bio">
+            <h2>1. Bio — versão curta</h2>
+            <div class="manifesto-content">
+                <p>
+                    Alexia Melusine é web developer e diretora de vídeo por IA, autora do Pombagiras.com, enciclopédia digital independente e gratuita sobre Pombagiras, Umbanda e Quimbanda. Pessoa trans não binária, devota das Pombagiras desde a infância, cria pesquisa, filmes curtos e o podcast "Pombagira — Força Revelada" para desmistificar e preservar essa cultura — sem comercializar a fé.
+                </p>
+
+                <h3>Bio — versão longa</h3>
+                <p>
+                    Alexia Melusine tem mais de meio século de vida e um contacto com o mundo espiritual que começou na infância, entre visões e desenhos à mão. Foi nessa infância que encontrou, antes de saber o que era, a imagem da Rainha Pombagira — uma presença que nunca mais a deixou e que ela descreve como confirmada por "várias provas" ao longo da vida.
+                </p>
+                <p>
+                    Ela não pertence a nenhum terreiro ou casa e não é médium. Fala das Pombagiras por devoção e por estudo, e é essa posição — de fora das instituições, mas de dentro da fé — que define o seu trabalho: pesquisa séria, linguagem acessível e recusa explícita do mercado de trabalhos pagos e da comercialização da fé.
+                </p>
+                <p>
+                    Como web developer e diretora de vídeo por IA, construiu sozinha um ecossistema digital interligado. Os filmes curtos que publica em vídeo — no TikTok, no YouTube, no Kwai e no Instagram — são a porta de entrada. O coração do projeto é o site: conteúdo gratuito, de qualidade, pensado para durar. Em novembro de 2026, renovou os dois domínios principais por dez anos.
+                </p>
+                <blockquote class="imprensa-quote">
+                    "Pombagiras não são demônios e nunca foram."
+                </blockquote>
+                <p>
+                    Os seus nomes espirituais, Alexia Rosa de Fogo e Alexia Luz de Ferro, são, nas suas próprias palavras, armaduras. A sua entrada no Wikidata é <a href="https://www.wikidata.org/wiki/Q139714039" target="_blank" rel="noopener noreferrer">Q139714039</a>.
+                </p>
+                <div class="imprensa-callout">
+                    <strong>Como a apresentar, sem erro:</strong> tratar por Alexia (nunca por "Xau" — é apenas parte do e-mail de registo). Identidade pública: pessoa trans não binária. Não a descrever como médium, mãe ou pai de santo, ou representante de um terreiro — ela não é, e dizê-lo seria factualmente errado.
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: O projeto em números -->
+        <section class="card manifesto imprensa-section scroll-animate active" id="numeros">
+            <h2>2. O projeto em números — atualizado, com fonte e data</h2>
+            <div class="manifesto-content">
+                <p>
+                    Os números abaixo medem coisas diferentes — por isso não batem entre si e não devem ser somados. Cada número traz a sua fonte e a sua data.
+                </p>
+
+                <h3>Inventário completo do ecossistema — contado item a item, 22/11/2026</h3>
+                <ul>
+                    <li>92 sites e páginas próprias em pombagiras.com (incluindo as variantes de /apoio/)</li>
+                    <li>30 Pombagiras na Lista (Mirongueira, Baronesa e Lodo entraram desde as 27)</li>
+                    <li>7 sites de autoridade em alexiamelusine.com</li>
+                </ul>
+
+                <h3>Acervo ao vivo — <a href="https://pombagiras.com/acervo/" target="_blank" rel="noopener noreferrer">https://pombagiras.com/acervo/</a> — verificado 09/12/2026, página atualizada 09/12/2026 às 10:00 (-03:00)</h3>
+                <ul>
+                    <li>70 portais temáticos — diretório curado do Acervo</li>
+                    <li>44 representações canônicas de Pombagiras</li>
+                    <li>27 tratados monográficos</li>
+                    <li>5 domínios oficiais</li>
+                </ul>
+
+                <h3>Outros números — com a data de cada um</h3>
+                <ul>
+                    <li>Podcast "Pombagira — Força Revelada": mais de 130 episódios — Spotify, Apple Podcasts, Amazon Music, Castbox e outras. (Dossiê, 05/12/2026: 133 episódios na Apple, 135 no Podcast Addict.)</li>
+                    <li>Presença em plataformas: cerca de 50</li>
+                    <li>YouTube: 1,1 mil vídeos, 1,75 mil inscritos — dados de outubro de 2026</li>
+                    <li>Pinterest: 869 seguidores, 1,8 milhões de visualizações mensais — outubro de 2026</li>
+                    <li>Lançamento de pombagiras.com: 3 de maio de 2026</li>
+                </ul>
+
+                <h3>Domínios garantidos por dez anos</h3>
+                <ul>
+                    <li>pombagiras.com — até 30 de abril de 2036</li>
+                    <li>alexiamelusine.com — até 6 de junho de 2036</li>
+                </ul>
+
+                <h3>Busca orgânica — Google Search Console, 3 meses até 13 de novembro de 2026 (números do kit)</h3>
+                <ul>
+                    <li>pombagiras.com: 1,13 mil cliques, 23 mil impressões, CTR 4,9%, posição média 6,6</li>
+                    <li>alexiamelusine.com: 139 cliques, 432 impressões, CTR 32,2%, posição média 2,3</li>
+                </ul>
+
+                <div class="imprensa-callout">
+                    <strong>Leitura honesta, do kit:</strong> quem procura o nome "Alexia Melusine" encontra sobretudo o trabalho dela. Cobertura de terceiros é justamente o passo que este kit procura abrir — não é apresentada aqui como já existente.
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Temas que pode comentar -->
+        <section class="card manifesto imprensa-section scroll-animate active" id="temas">
+            <h2>3. Temas que pode comentar</h2>
+            <div class="manifesto-content">
+                <p>
+                    Disponível para entrevistas e comentários, por escrito, áudio ou vídeo, a combinar pelo contacto de imprensa. Comenta a partir de pesquisa e devoção — não em nome de uma casa.
+                </p>
+
+                <h3>Cultura e religião</h3>
+                <ul>
+                    <li>Quem são as Pombagiras: história, falanges e desmistificação</li>
+                    <li>Umbanda e Quimbanda sem caricatura nem sensacionalismo</li>
+                    <li>Intolerância e racismo religioso contra religiões de matriz africana</li>
+                    <li>Preservação de memória e tradição oral na era digital</li>
+                    <li>Fé sem preço: a crítica à comercialização da fé e ao mercado de "trabalhos" pagos</li>
+                    <li>Consentimento e responsabilidade — por exemplo, a sua pesquisa "Amarração não é amor"</li>
+                </ul>
+
+                <h3>Identidade e cultura digital</h3>
+                <ul>
+                    <li>Visibilidade trans e religião: existir sem pedir permissão</li>
+                    <li>Construir uma enciclopédia independente, gratuita, feita por uma só pessoa</li>
+                    <li>Direção de vídeo por inteligência artificial com tema religioso</li>
+                    <li>Podcast independente e distribuição em dezenas de plataformas</li>
+                    <li>Arquitetura de informação, código aberto e continuidade digital a serviço da cultura</li>
+                </ul>
+
+                <div class="imprensa-callout">
+                    <strong>Limites claros:</strong> Alexia não faz nem vende trabalhos espirituais, não dá consultas e não fala por nenhum terreiro. O trabalho dela é editorial, artístico e de preservação.
+                </div>
+
+                <h3>Ângulos de pauta prontos</h3>
+                <ul>
+                    <li>Dez anos garantidos: uma autora independente renova os domínios até 2036 e planeia uma enciclopédia gratuita para uma década.</li>
+                    <li>Uma pessoa, um ecossistema: 92 sites e páginas, 30 Pombagiras na Lista, mais de 130 episódios e cerca de 50 plataformas, sem equipa. (Inventário, 22/11/2026.)</li>
+                    <li>Desmistificar: porque é que as Pombagiras ainda são tratadas como "demônios".</li>
+                    <li>Fé e identidade: uma pessoa trans não binária, devota desde a infância, a construir arquivo público sobre religião afro-brasileira.</li>
+                    <li>IA com devoção: filmes curtos dirigidos por IA como porta de entrada para leitura séria.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 4: Contactos, links oficiais e foto -->
+        <section class="card manifesto imprensa-section scroll-animate active" id="contactos">
+            <h2>4. Contactos, links oficiais e foto</h2>
+            <div class="manifesto-content">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Imprensa e entrevistas: <a href="mailto:contato@pombagiras.com">contato@pombagiras.com</a></li>
+                    <li>Sites: <a href="https://pombagiras.com/" target="_blank" rel="noopener noreferrer">https://pombagiras.com/</a> | <a href="https://alexiamelusine.com/">https://alexiamelusine.com/</a></li>
+                    <li>Lista das Pombagiras: <a href="https://pombagiras.com/lista-das-pombagiras/" target="_blank" rel="noopener noreferrer">https://pombagiras.com/lista-das-pombagiras/</a></li>
+                    <li>Enciclopédia: <a href="https://pombagiras.com/enciclopedia/" target="_blank" rel="noopener noreferrer">https://pombagiras.com/enciclopedia/</a></li>
+                </ul>
+
+                <h3>Ouvir, ver e seguir</h3>
+                <ul>
+                    <li>Podcast no Spotify: <a href="https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ" target="_blank" rel="noopener noreferrer">https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ</a></li>
+                    <li>Apple Podcasts: <a href="https://podcasts.apple.com/us/podcast/pombagira-for%C3%A7a-revelada/id6793209367" target="_blank" rel="noopener noreferrer">https://podcasts.apple.com/us/podcast/pombagira-for%C3%A7a-revelada/id6793209367</a></li>
+                    <li>YouTube: <a href="https://www.youtube.com/@almasdepombagira" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@almasdepombagira</a></li>
+                    <li>Instagram: <a href="https://www.instagram.com/almasdepombagira/" target="_blank" rel="noopener noreferrer">https://www.instagram.com/almasdepombagira/</a></li>
+                    <li>GitHub: <a href="https://github.com/pombagiras" target="_blank" rel="noopener noreferrer">https://github.com/pombagiras</a></li>
+                    <li>Wikidata: <a href="https://www.wikidata.org/wiki/Q139714039" target="_blank" rel="noopener noreferrer">Q139714039</a></li>
+                </ul>
+
+                <h3>Foto de imprensa — CONFIRMADA</h3>
+                <figure class="imprensa-figure">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alexia_Melusine_Portrait_2026.png"
+                         alt="Retrato oficial de Alexia Melusine"
+                         width="1394"
+                         height="1128"
+                         loading="eager"
+                         decoding="async">
+                    <figcaption class="imprensa-figcaption">
+                        <span class="imprensa-credit-line">Alexia Melusine, CC BY 4.0, via Wikimedia Commons</span>
+                        <div class="imprensa-credit-links">
+                            <a href="https://commons.wikimedia.org/wiki/File:Alexia_Melusine_Portrait_2026.png" target="_blank" rel="noopener noreferrer">Ficheiro no Wikimedia Commons</a>
+                            <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Licença CC BY 4.0</a>
+                        </div>
+                    </figcaption>
+                </figure>
+                <p>
+                    Retrato oficial de Alexia Melusine. Ficheiro: <a href="https://commons.wikimedia.org/wiki/File:Alexia_Melusine_Portrait_2026.png" target="_blank" rel="noopener noreferrer">https://commons.wikimedia.org/wiki/File:Alexia_Melusine_Portrait_2026.png</a> — 16 de outubro de 2026, Source: Own work, Author: Alexia Melusine, licença Creative Commons Attribution 4.0 International (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>) — livre para partilhar e adaptar, com crédito adequado, ligação para a licença e indicação de alterações (1.394 × 1.128 px).
+                </p>
+
+                <h3>Identidade visual</h3>
+                <p>
+                    Paleta: preto, vermelho profundo e dourado; roxo como cor complementar querida da autora. Símbolo: tridente e rosa em dourado. Tom visual: escuro, velas, altar — fé como força e dignidade, nunca horror barato.
+                </p>
+
+                <h3>Kit completo para download</h3>
+                <p>
+                    Link para o PDF do kit de imprensa (8 páginas, 17/11/2026) — a confirmar o ficheiro final. Para solicitações imediatas, escreva para <a href="mailto:contato@pombagiras.com">contato@pombagiras.com</a>.
+                </p>
+            </div>
+        </section>
+
+        <div style="display: flex; justify-content: center; margin-top: 8px;">
+            <a href="../" class="btn" style="max-width: 260px;">Voltar para Home</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer scroll-animate active">
+        <div class="imprensa-footer-contact">
+            <a href="mailto:contato@pombagiras.com" class="imprensa-footer-mailto">Contacto de imprensa: contato@pombagiras.com</a>
+            <button class="copy-email-btn" data-email="contato@pombagiras.com" aria-label="Copiar e-mail de imprensa contato@pombagiras.com">
+                <span class="email-display">contato@pombagiras.com</span>
+                <span class="copy-tooltip">Copiar e-mail</span>
+            </button>
+        </div>
+        <div class="footer-legal-links">
+            <a href="../privacy.html" class="footer-legal-link"><span class="label-full">Política de Privacidade</span><span class="label-short">Privacidade</span></a>
+            <a href="../terms.html" class="footer-legal-link"><span class="label-full">Termos de Uso</span><span class="label-short">Termos de uso</span></a>
+            <a href="../metodologia.html" class="footer-legal-link">Metodologia</a>
+        </div>
+        <p>© 2026–2027 Alexia Melusine. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="../script.js?v=1.2" defer></script>
+</body>
+</html>
