@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
   <link rel="apple-touch-icon" sizes="180x180" href="https://cdn.pombagiras.com/assets/apple-touch-icon.png">
   <link rel="manifest" href="https://alexiamelusine.com/manifest.webmanifest">
+  <link rel="preload" as="image" href="../assets/alexia-melusine-portrait-2026.webp" fetchpriority="high">
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile">
@@ -396,8 +397,8 @@
       animation: card-enter .9s cubic-bezier(.25,.46,.45,.94) both;
     }
     @keyframes card-enter {
-      from { opacity:0; transform: translateY(28px) scale(.97); }
-      to   { opacity:1; transform: translateY(0) scale(1); }
+      from { transform: translateY(28px) scale(.97); }
+      to   { transform: translateY(0) scale(1); }
     }
 
     /* ─── FLIP CARD ─── */
