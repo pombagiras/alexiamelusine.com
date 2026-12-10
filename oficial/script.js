@@ -152,13 +152,16 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Inicializar o estado das abas: mostrar apenas a primeira ativa
+    // Inicializar o estado das abas: respeitar o painel com active-panel (fallback para o índice 0)
+    const initialPanelIdx = Array.from(tabPanels).findIndex(panel => panel.classList.contains('active-panel'));
+    const activeIndex = initialPanelIdx !== -1 ? initialPanelIdx : 0;
     tabPanels.forEach((panel, idx) => {
-        if (idx === 0) {
+        if (idx === activeIndex) {
             panel.style.display = 'block';
             panel.classList.add('active-panel');
         } else {
             panel.style.display = 'none';
+            panel.classList.remove('active-panel');
         }
     });
 
