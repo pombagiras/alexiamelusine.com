@@ -808,6 +808,10 @@ body {
     gap: 16px;
 }
 
+.eco-crosslink-item--wide {
+    grid-column: span 2;
+}
+
 .eco-crosslink-item {
     display: flex;
     flex-direction: column;
@@ -975,6 +979,10 @@ body {
 
     .eco-crosslink-grid {
         grid-template-columns: 1fr;
+    }
+
+    .eco-crosslink-item--wide {
+        grid-column: auto;
     }
     
     .hero {

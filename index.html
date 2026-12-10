@@ -59,7 +59,7 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&display=swap"></noscript>
 
     <!-- Stylesheet with Cache Buster -->
-    <link rel="stylesheet" href="style.css?v=3.8">
+    <link rel="stylesheet" href="style.css?v=3.9">
     <style>
       .manifesto-status-container {
         display: inline-flex !important;
@@ -149,54 +149,55 @@
         gap: 10px;
       }
       @media (max-width: 480px) {
+        .hero {
+          padding-left: 10px;
+          padding-right: 10px;
+        }
+        .hero-info,
+        .hero-meta-row {
+          min-width: 0;
+          width: 100%;
+        }
         .hero-meta-actions {
+          width: 100%;
+          max-width: 100%;
           flex-wrap: nowrap;
-          gap: 6px;
+          gap: 4px;
           justify-content: center;
         }
         .hero-meta-actions .textos-status-container,
         .hero-meta-actions .status-container,
         .hero-meta-actions .btn-oficial {
-          padding: 5px 10px !important;
-          font-size: 0.68rem !important;
-          letter-spacing: 0.5px !important;
+          flex: 1 1 0;
+          min-width: 0;
+          justify-content: center;
+          padding: 4px 6px !important;
+          font-size: 0.62rem !important;
+          letter-spacing: 0.3px !important;
           white-space: nowrap !important;
         }
         .hero-meta-actions .textos-status-container,
         .hero-meta-actions .status-container {
-          gap: 5px !important;
+          gap: 4px !important;
         }
         .hero-meta-actions .textos-status-dot,
         .hero-meta-actions .status-dot {
-          width: 6px !important;
-          height: 6px !important;
+          width: 5px !important;
+          height: 5px !important;
           flex-shrink: 0 !important;
-        }
-      }
-      @media (max-width: 379px) {
-        .hero {
-          padding-left: 12px;
-          padding-right: 12px;
-        }
-        .hero-meta-actions {
-          gap: 4px;
-        }
-        .hero-meta-actions .textos-status-container,
-        .hero-meta-actions .status-container,
-        .hero-meta-actions .btn-oficial {
-          padding: 5px 8px !important;
         }
       }
       @media (max-width: 349px) {
         .hero-meta-actions {
           flex-wrap: wrap;
           gap: 8px;
-          max-width: 215px;
+          max-width: 195px;
           margin: 0 auto;
         }
         .hero-meta-actions .textos-status-container,
         .hero-meta-actions .status-container,
         .hero-meta-actions .btn-oficial {
+          flex: 0 1 auto;
           padding: 5px 10px !important;
         }
       }
@@ -745,6 +746,28 @@
                     </span>
                     <span class="eco-crosslink-name">Imprensa</span>
                     <span class="eco-crosslink-sub">Press Kit, Bio &amp; Contacto</span>
+                </a>
+                <a href="https://pombagiras.com/guardias/" target="_blank" rel="noopener noreferrer" class="eco-crosslink-item eco-crosslink-item--wide">
+                    <span class="eco-crosslink-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="url(#guardias-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="36" height="36" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="guardias-grad" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22">
+                                    <stop offset="0%" stop-color="#C59B27" />
+                                    <stop offset="100%" stop-color="#A80C1E" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="12" cy="12" r="10" stroke-opacity="0.15"/>
+                            <path d="M12 4v16" stroke-width="1.5"/>
+                            <path d="M12 4l-1.5 2h3L12 4z" fill="url(#guardias-grad)"/>
+                            <path d="M7 8c0 5 5 5.5 5 5.5" stroke-width="1.5"/>
+                            <path d="M7 8L5.5 9.5h3L7 8z" fill="url(#guardias-grad)"/>
+                            <path d="M17 8c0 5-5 5.5-5 5.5" stroke-width="1.5"/>
+                            <path d="M17 8l-1.5 1.5h3L17 8z" fill="url(#guardias-grad)"/>
+                            <path d="M10 16h4" stroke-width="1.5"/>
+                        </svg>
+                    </span>
+                    <span class="eco-crosslink-name">As Guardiãs</span>
+                    <span class="eco-crosslink-sub">Guardiãs dos Caminhos</span>
                 </a>
             </div>
         </section>
