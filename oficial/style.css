@@ -79,7 +79,7 @@ body {
     transform: translate(-50%, -50%);
     pointer-events: none;
     z-index: 99999;
-    mix-blend-mode: difference;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.55), 0 0 12px rgba(212, 175, 55, 0.45);
     transition: width 0.3s, height 0.3s, background-color 0.3s, border-color 0.3s;
     display: none;
 }
@@ -93,14 +93,20 @@ body {
     transform: translate(-50%, -50%);
     pointer-events: none;
     z-index: 99999;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
     display: none;
 }
 
 @media (pointer: fine) {
     .custom-cursor, .custom-cursor-dot {
+        display: none;
+    }
+    .has-custom-cursor .custom-cursor,
+    .has-custom-cursor .custom-cursor-dot {
         display: block;
     }
-    body, a, button, [role="button"] {
+    .has-custom-cursor,
+    .has-custom-cursor * {
         cursor: none !important;
     }
 }

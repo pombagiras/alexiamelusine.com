@@ -34,14 +34,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const cursor = document.querySelector('.custom-cursor');
     const cursorDot = document.querySelector('.custom-cursor-dot');
 
-    if (!isTouchDevice && !prefersReducedMotion && cursor && cursorDot) {
+    if (!isTouchDevice && cursor && cursorDot) {
         let mouseX = 0, mouseY = 0;
         let cursorX = 0, cursorY = 0;
         let cursorRafId = null;
+        let hasActivatedCursor = false;
 
         document.addEventListener('mousemove', (e) => {
             mouseX = e.clientX;
             mouseY = e.clientY;
+
+            if (!hasActivatedCursor) {
+                hasActivatedCursor = true;
+                cursorX = mouseX;
+                cursorY = mouseY;
+                cursor.style.left = `${cursorX}px`;
+                cursor.style.top = `${cursorY}px`;
+                document.documentElement.classList.add('has-custom-cursor');
+            }
             
             // O ponto segue o mouse instantaneamente
             cursorDot.style.left = `${mouseX}px`;
@@ -91,8 +101,8 @@ document.addEventListener('DOMContentLoaded', () => {
             el.addEventListener('mouseenter', () => {
                 cursor.style.width = '48px';
                 cursor.style.height = '48px';
-                cursor.style.borderColor = 'var(--clr-red)';
-                cursor.style.backgroundColor = 'rgba(168, 12, 30, 0.1)';
+                cursor.style.borderColor = 'var(--clr-brass)';
+                cursor.style.backgroundColor = 'transparent';
             });
 
             el.addEventListener('mouseleave', () => {

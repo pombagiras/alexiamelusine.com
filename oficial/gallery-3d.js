@@ -221,9 +221,8 @@
             cardElements.push({ element: card, index: index });
         });
 
-        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         let currentAngle = 0;
-        let velocity = prefersReducedMotion ? 0 : 0.12;
+        let velocity = 0.12;
         let isDragging = false;
         let isDraggingState = false;
         let startX = 0;
@@ -264,17 +263,16 @@
         }
 
         function render60FPS() {
-            if (!galleryInView || document.hidden || prefersReducedMotion) {
+            if (!galleryInView || document.hidden) {
                 galleryRafId = null;
                 return;
             }
             if (!isDragging) {
                 if (Math.abs(velocity) > 0.12) {
-                    velocity *= 0.95; 
-                } else if (!isHovered) {
-                    velocity = 0.12; 
-                } else {
-                    velocity *= 0.92;
+                    velocity *= 0.95; // inércia do arrasto, a descer devagar
+                }
+                if (Math.abs(velocity) <= 0.12) {
+                    velocity = 0.12; // PISO: rotação contínua, nunca para — nem com hover
                 }
                 currentAngle += velocity;
             }
@@ -284,7 +282,7 @@
         }
 
         function startGalleryLoop() {
-            if (!prefersReducedMotion && galleryInView && !document.hidden && !galleryRafId) {
+            if (galleryInView && !document.hidden && !galleryRafId) {
                 galleryRafId = requestAnimationFrame(render60FPS);
             }
         }
@@ -297,22 +295,20 @@
 
         drawCylinder();
 
-        if (!prefersReducedMotion) {
-            if ('IntersectionObserver' in window) {
-                new IntersectionObserver((entries) => {
-                    galleryInView = entries[0].isIntersecting;
-                    if (galleryInView) startGalleryLoop();
-                    else stopGalleryLoop();
-                }, { rootMargin: '100px 0px', threshold: 0.01 }).observe(root);
-            } else {
-                galleryInView = true;
-                startGalleryLoop();
-            }
-            document.addEventListener('visibilitychange', () => {
-                if (document.hidden) stopGalleryLoop();
-                else startGalleryLoop();
-            });
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver((entries) => {
+                galleryInView = entries[0].isIntersecting;
+                if (galleryInView) startGalleryLoop();
+                else stopGalleryLoop();
+            }, { rootMargin: '100px 0px', threshold: 0.01 }).observe(root);
+        } else {
+            galleryInView = true;
+            startGalleryLoop();
         }
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) stopGalleryLoop();
+            else startGalleryLoop();
+        });
 
         function handlePointerDown(e) {
             isDragging = true;
@@ -341,9 +337,8 @@
                 }
                 const sensitivity = window.innerWidth < 640 ? 0.35 : 0.25;
                 currentAngle += deltaX * sensitivity;
-                velocity = prefersReducedMotion ? 0 : deltaX * sensitivity * 0.8;
+                velocity = deltaX * sensitivity * 0.8;
                 lastX = clientX;
-                if (prefersReducedMotion) drawCylinder();
             }
         }
 
